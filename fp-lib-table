@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name zuse)(type KiCad)(uri ${KIPRJMOD}/footprints/zuse.pretty)(options "")(descr "Own footprints; the rest from the KiCad 10 standard libraries, as in unimoc_jacobi"))
+)
