@@ -39,7 +39,8 @@ Mounted at the bottom in the middle of the cart, in a 3D-printed enclosure
 | JST PH 4-pin | Display (WT32-SC01 Plus): RS-485 A, B, GND, +5 V (switched) |
 | JST PH 3-pin | Steering angle sensor (AS5048A PWM): +5 V, GND, PWM |
 | JST PH 6-pin | Universal port (GNSS or other): +5 V, GND, UART TX, RX, I2C SCL, SDA; PPS on the spare of a 7-pin |
-| JST PH, 12 contacts in two connectors | Driver inputs to GND: key, engage, gear forward, gear reverse, mode, light, indicator left, indicator right, brake switch, 2 spare, GND |
+| JST PH, 9 contacts | Driver inputs to GND: key, engage, light, indicator left, indicator right, brake switch, 2 spare, GND |
+| Micro-Fit 3.0, 2 × 6 | Gear buttons R, N, 1, 2, 3 (to GND) and their 5 V lamps (low-side MOSFETs), lamp supply, GND |
 | Micro-Fit 3.0 (light board) | Six lamp outputs at 12 V and their returns |
 | microSD | Logging |
 | USB-C | DFU recovery |
